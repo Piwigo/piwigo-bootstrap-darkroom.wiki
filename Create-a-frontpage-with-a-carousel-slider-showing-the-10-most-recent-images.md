@@ -1,7 +1,7 @@
 You will need:
 * bootstrap_darkroom >= 1.1.3
 * the AdditionalPages plug-in
-* some (bootstrap carousel code)[http://getbootstrap.com/javascript/#carousel]
+* some (http://getbootstrap.com/javascript/#carousel)[bootstrap carousel code]
 * a little bit of jQuery
 
 1. Create a new page in AdditionalPages plugin
