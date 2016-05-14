@@ -6,5 +6,6 @@ Attempt to document support status for various plug-ins.
 |Batch Downloader|Yes|Some glitches in the navbar|
 |Download by Size|No|Basic functionality is there after adding _id="downloadSwitchLink"_ to the download button, but it messes up the DOM|
 |GThumb+|Yes||
+|OpenStreetMap|Yes||
 |rightClick|Yes||
 |RV Thumb Scroller|Yes||
