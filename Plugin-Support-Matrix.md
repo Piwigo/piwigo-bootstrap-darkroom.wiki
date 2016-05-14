@@ -8,5 +8,6 @@ Attempt to document support status for various plug-ins.
 |Download by Size|No|Basic functionality is there after adding _id="downloadSwitchLink"_ to the download button, but it messes up the DOM|
 |GThumb+|Yes||
 |OpenStreetMap|Yes||
+|Perso Footer|Yes||
 |rightClick|Yes||
 |RV Thumb Scroller|Yes||
