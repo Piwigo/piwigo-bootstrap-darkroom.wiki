@@ -11,3 +11,4 @@ Attempt to document support status for various plug-ins.
 |Perso Footer|Yes||
 |rightClick|Yes||
 |RV Thumb Scroller|Yes||
+|VideoJS|Yes||
