@@ -12,4 +12,4 @@ Attempt to document support status for various plug-ins.
 |Perso Footer|Yes||
 |rightClick|Yes||
 |RV Thumb Scroller|Yes||
-|VideoJS|Yes||
+|VideoJS|Yes|PhotoSwipe slideshow shows the thumbnail, not the video|
