@@ -3,12 +3,12 @@ Attempt to document support status for various plug-ins.
 | Plugin | Works? | Issues/Notes |
 |--------|-----------|--------|
 |Add `<head>` element|Yes||
-|AdditionalPages|Yes|added [_template/menubar_additional_pages.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/menubar_additional_pages.tpl)|
-|Batch Downloader|Yes|Minor display glitches in the navbar, but works|
-|Download by Size|No|Basic functionality is there after adding _id="downloadSwitchLink"_ to the download button, but it messes up the DOM|
+|AdditionalPages|Yes|requires [_template/menubar_additional_pages.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/menubar_additional_pages.tpl)|
+|Batch Downloader|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|Download by Size|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
 |Extended Description|Yes||
 |GThumb+|Yes||
-|OpenStreetMap|Yes||
+|OpenStreetMap|Yes|requires css fix for the button's icon|
 |Perso Footer|Yes||
 |rightClick|Yes||
 |RV Thumb Scroller|Yes||
