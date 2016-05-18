@@ -8,7 +8,7 @@ Attempt to document support status for various plug-ins.
 |Download by Size|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
 |Extended Description|Yes||
 |GThumb+|Yes||
-|OpenStreetMap|Yes|requires css fix for the button's icon|
+|OpenStreetMap|Yes|requires [css fix for the button's icon](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/theme.css#L107)|
 |Perso Footer|Yes||
 |rightClick|Yes||
 |RV Thumb Scroller|Yes||
