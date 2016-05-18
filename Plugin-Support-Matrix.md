@@ -11,5 +11,6 @@ Attempt to document support status for various plug-ins.
 |OpenStreetMap|Yes|requires [css fix for the button's icon](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/theme.css#L107)|
 |Perso Footer|Yes||
 |rightClick|Yes||
+|RV Menu Tree|No|expects a different menu structure|
 |RV Thumb Scroller|Yes||
 |VideoJS|Yes|PhotoSwipe slideshow shows the thumbnail, not the video|
