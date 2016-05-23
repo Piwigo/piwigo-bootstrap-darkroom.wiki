@@ -4,6 +4,7 @@ Attempt to document support status for various plug-ins.
 |--------|-----------|--------|
 |Add `<head>` element|Yes||
 |AdditionalPages|Yes|requires [_template/menubar_additional_pages.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/menubar_additional_pages.tpl)|
+|Advanced Menu Manager|No|See https://github.com/Philio/bootstrapdefault/issues/10|
 |Batch Downloader|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
 |Download by Size|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
 |Extended Description|Yes||
