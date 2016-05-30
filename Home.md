@@ -5,3 +5,4 @@ Some documentation, tips & tricks:
 * [[Create a frontpage with a carousel slider showing the 10 most recent images]]
 * [[Hide image metadata by default]]
 * [[Make it work like Smartpocket]]
+* [[Video support]]
