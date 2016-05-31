@@ -5,6 +5,7 @@ The method explained here uses
 * The Piwigo webservice API to fetch the 10 most recent images
 * some jQuery voodoo for fetching the data and creating the HTML code
 
+
 1. Create a new page in AdditionalPages plugin
 2. Use following content (see comments for hints on how to customize)
 
