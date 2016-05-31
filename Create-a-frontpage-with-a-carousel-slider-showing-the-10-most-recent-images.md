@@ -1,8 +1,9 @@
-You will need:
-* bootstrap_darkroom >= 1.1.3
-* the AdditionalPages plug-in
-* some [Boostrap Carousel code](http://getbootstrap.com/javascript/#carousel)
-* a little bit of jQuery
+You can create a frontpage with a large carousel like the "Extended Description" plugin provides with it's built-in nivo slider.
+
+The method explained here uses
+* standard bootstrap javascript components (no additional scripts)
+* The Piwigo webservice API to fetch the 10 most recent images
+* some jQuery voodoo for fetching the data and creating the HTML code
 
 1. Create a new page in AdditionalPages plugin
 2. Use following content (see comments for hints on how to customize)
