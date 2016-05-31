@@ -14,4 +14,4 @@ Attempt to document support status for various plug-ins.
 |rightClick|Yes||
 |RV Menu Tree|No|expects a different menu structure|
 |RV Thumb Scroller|Yes||
-|VideoJS|Yes|PhotoSwipe slideshow shows the thumbnail, not the video|
+|VideoJS|Yes|PhotoSwipe slideshow uses it's own video implementation|
