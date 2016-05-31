@@ -4,6 +4,7 @@ The method explained here uses
 * standard bootstrap javascript components (no additional scripts)
 * The Piwigo webservice API to fetch the 10 most recent images
 * some jQuery voodoo for fetching the data and creating the HTML code
+* and the AdditionalPages plugin
 
 
 1. Create a new page in AdditionalPages plugin
