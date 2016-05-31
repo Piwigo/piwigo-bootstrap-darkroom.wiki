@@ -3,6 +3,7 @@ For both a standard HTML 5 video player widget is used.
 
 Some notes on this:
 * Currently only mp4/m4v files are handled.
+* There is no fancy metadata sycronization like piwigo-videojs provides.
 * The video implementation is totally independent from other plugins. Just upload .mp4/.m4v videos to any virtual or physical gallery using the upload form in the backend.
 * In order to be able to upload videos you need to add following override in local/config/config.inc.php:
 ```
