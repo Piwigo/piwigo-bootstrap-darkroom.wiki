@@ -6,5 +6,3 @@ Some documentation, tips & tricks:
 * [[Hide image metadata by default]]
 * [[Make it work like Smartpocket]]
 * [[Video support]]
-
-<div style="background-color: #4f4f4f;">#4f4f4f</div>
