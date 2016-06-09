@@ -9,7 +9,7 @@ The method explained here uses
 See it in action on the Demo site: https://pwgdemo.kuther.net/index/page/startpage_with_carousel
 The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included since)
 
-
+## How it works
 1. Create a new page in AdditionalPages plugin
 2. Use following content (see comments for hints on how to customize)
 
