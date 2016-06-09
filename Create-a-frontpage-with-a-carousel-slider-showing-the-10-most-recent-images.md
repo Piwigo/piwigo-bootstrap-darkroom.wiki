@@ -1,10 +1,12 @@
 You can create a frontpage with a large carousel like the "Extended Description" plugin provides with it's built-in nivo slider.
 
 The method explained here uses
-* standard bootstrap javascript components (no additional scripts)
+* standard bootstrap carousel component (no additional scripts)
 * The Piwigo webservice API to fetch the 10 most recent images
 * some jQuery voodoo for fetching the data and creating the HTML code
-* and the AdditionalPages plugin
+* the AdditionalPages plugin
+
+See it in action on the Demo site: https://pwgdemo.kuther.net/index/page/startpage_with_carousel
 
 
 1. Create a new page in AdditionalPages plugin
@@ -13,15 +15,40 @@ The method explained here uses
 ```
 <!-- CSS style -->
 <style type="text/css">
-.navbar-secondary { display: none; }   /* hide the second navbar*/
-.copyright { display: none; }          /* hide the footer */
-.carousel { padding-top: 20px; }       
-.item>a>img { margin: auto; }          /* center-align images in the slider */
-.carousel-control { background: none !important; }
+.nav-wrapper { display: none; }   /* hide the second navbar*/
+/* .copyright { display: none; }          hide the footer */
+#last10items { padding-top: 0px; }
+#last10items .item {
+   min-width: 100%;
+   padding-top: 0px;
+   padding-bottom: 15px;
+   justify-content: center;
+   align-items: center;
+}  
+#last10items .item>a>img {
+   flex: none;
+   min-width: 100%;
+   max-width: none;
+   min-height: 100%;
+   box-shadow: 0 6px 10px 0 rgba(0, 0, 0, .14), 0 1px 18px 0 rgba(0, 0, 0, .12), 0 3px 5px -1px rgba(0, 0, 0, .2);
+}
+#last10items .carousel-inner { display: flex; }
+#last10items .carousel-control { background: none !important; }
+#last10items .carousel-indicators { opacity: 0.2; }
+#last10items .carousel-indicators:hover { opacity: 0.6; }
+.jumbotron {
+   height: 150px;
+   padding: 15px 0 15px;
+   box-shadow: 0 6px 10px 0 rgba(0, 0, 0, .14), 0 1px 18px 0 rgba(0, 0, 0, .12), 0 3px 5px -1px rgba(0, 0, 0, .2);
+}
+#content-spacer {
+   width: 100%;
+   padding: 0px 0px;
+}
 </style>
 
 <!-- HTML code -->
-<div id="last10items" class="carousel slide" data-ride="carousel">
+<div id="last10items" class="carousel carousel-fade slide" data-ride="carousel">
   <!-- placeholder ol for the indicator bullets, remove if you don't want them -->
   <ol class="carousel-indicators">
   </ol>
@@ -51,17 +78,25 @@ $.getJSON(pwg_api, function (json) {
 
     /* loop over the results, and append the ol's and div's to above html skeleton */
     $.each( images, function ( i, image ) {
-       console.log(image);
        var src = image.derivatives.large.url; /* replace large with xlarge, medium, square */
        var name = image.file;
        var link = image.page_url;
        if (i === 0) {
-          $('.carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '" class="active"></li>');
-          $('.carousel-inner').append('<div class="item active text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '"></img></a></div>');
+          $('#last10items .carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '" class="active"></li>');
+          $('#last10items .carousel-inner').append('<div class="item active text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '" height="' + image.height + '"></img></a></div>');
        } else {
-          $('.carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '"></li>');
-          $('.carousel-inner').append('<div class="item text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '"></img></a></div>');
+          $('#last10items .carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '"></li>');
+          $('#last10items .carousel-inner').append('<div class="item text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '" height="' + image.height + '"></img></a></div>');
        }
+    });
+
+    $('#theHeader').html('<h1>Make it your own</h1><p>With a little bit of jQuery and CSS.</p>');
+    var $height = window.innerHeight - ($('.jumbotron').outerHeight() + $('.navbar-main').height());
+    $('#last10items .carousel-inner').css('height', $height);
+    $('#last10items .item>a>img').each(function() {
+        console.log($height + ', ' + ($(this).attr('height') - $height) + ', ' + ($(this).attr('height') - $height) / 4);
+        $(this).css('margin-top', '-' + (($(this).attr('height') - $height) / 4) + 'px');
     });
 });
 </script>
+```
