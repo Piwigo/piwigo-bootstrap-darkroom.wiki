@@ -90,11 +90,12 @@ $.getJSON(pwg_api, function (json) {
        }
     });
 
+    /* If the header is set to something else in options, you can override it like this */
     $('#theHeader').html('<h1>Make it your own</h1><p>With a little bit of jQuery and CSS.</p>');
+    /* center-align the image vertically - didn't get it working with pure CSS :( */
     var $height = window.innerHeight - ($('.jumbotron').outerHeight() + $('.navbar-main').height());
     $('#last10items .carousel-inner').css('height', $height);
     $('#last10items .item>a>img').each(function() {
-        console.log($height + ', ' + ($(this).attr('height') - $height) + ', ' + ($(this).attr('height') - $height) / 4);
         $(this).css('margin-top', '-' + (($(this).attr('height') - $height) / 4) + 'px');
     });
 });
