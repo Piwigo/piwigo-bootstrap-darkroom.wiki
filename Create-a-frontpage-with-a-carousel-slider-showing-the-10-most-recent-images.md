@@ -7,6 +7,7 @@ The method explained here uses
 * the AdditionalPages plugin
 
 See it in action on the Demo site: https://pwgdemo.kuther.net/index/page/startpage_with_carousel
+The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included since)
 
 
 1. Create a new page in AdditionalPages plugin
@@ -16,7 +17,6 @@ See it in action on the Demo site: https://pwgdemo.kuther.net/index/page/startpa
 <!-- CSS style -->
 <style type="text/css">
 .nav-wrapper { display: none; }   /* hide the second navbar*/
-/* .copyright { display: none; }          hide the footer */
 #last10items { padding-top: 0px; }
 #last10items .item {
    min-width: 100%;
