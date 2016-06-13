@@ -22,7 +22,7 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
 #last10items .item {
    min-width: 100%;
    padding-top: 0px;
-   padding-bottom: 15px;
+   padding-bottom: 0px;
    justify-content: center;
    align-items: center;
 }  
@@ -30,7 +30,6 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
    flex: none;
    min-width: 100%;
    max-width: none;
-   min-height: 100%;
    box-shadow: 0 6px 10px 0 rgba(0, 0, 0, .14), 0 1px 18px 0 rgba(0, 0, 0, .12), 0 3px 5px -1px rgba(0, 0, 0, .2);
 }
 #last10items .carousel-inner { display: flex; }
@@ -91,13 +90,17 @@ $.getJSON(pwg_api, function (json) {
        }
     });
 
-    /* If the header is set to something else in options, you can override it like this */
     $('#theHeader').html('<h1>Make it your own</h1><p>With a little bit of jQuery and CSS.</p>');
-    /* center-align the image vertically - didn't get it working with pure CSS :( */
     var $height = window.innerHeight - ($('.jumbotron').outerHeight() + $('.navbar-main').height());
     $('#last10items .carousel-inner').css('height', $height);
     $('#last10items .item>a>img').each(function() {
-        $(this).css('margin-top', '-' + (($(this).attr('height') - $height) / 4) + 'px');
+         if (window.innerHeight < window.innerWidth) {
+            if ($(this).attr('height') > $height) {
+                $(this).css('margin-top', '-' + (($(this).attr('height') - $height) / 4) + 'px');
+            }
+         } else {
+            $(this).css({'max-height': '100%', 'min-height':'100%'});
+         }
     });
 });
 </script>
