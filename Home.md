@@ -7,3 +7,4 @@ Some documentation, tips & tricks:
 * [[Hide image metadata by default]]
 * [[Make it work like Smartpocket]]
 * [[Video support]]
+* [[EXIF Metadata in PhotoSwipe]]
