@@ -1,5 +1,5 @@
 You can show the the picture's EXIF metadata in PhotoSwipe.
-This feature is disabled by default, see [Performance considerations](#Performace considerations)
+This feature is disabled by default, see [Performance considerations](#performance-considerations)
 
 ### Name<->Tag mapping
 It uses PHPs read_exif_data function through Piwigo's get_exif_data(), which requires a 1to1 mapping from tag names to EXIF fields. The default mapping should work for most vendor/lens combinations, with the exception of older Canon bodies/lenses.
