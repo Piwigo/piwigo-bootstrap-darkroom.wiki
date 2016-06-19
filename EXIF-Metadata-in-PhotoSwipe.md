@@ -20,7 +20,7 @@ $config['bootstrap_darkroom_ps_exif_mapping' = array(
 Additionally, you can set a search & replace filter on each tag. This is handy if your camera vendor decided to set the "make" tag to "_OLYMPUS IMAGING CORP._" and you prefer it to be just "_Olympus_".
 ```
 $conf['bootstrap_darkroom_ps_exif_replacements'] = array(
-  'make' => array('OLYMPUS IMAGING CORP.','OLYMPUS')
+  'make' => array('OLYMPUS IMAGING CORP.','Olympus')
   );
 ```
 
