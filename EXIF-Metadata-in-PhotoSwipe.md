@@ -29,4 +29,4 @@ $conf['bootstrap_darkroom_ps_exif_replacements'] = array(
 ```
 
 ### Performance considerations
-Be aware that each images data is extracted from the file directly when the page is loaded (category, thumbnails, picture page). If you have albums with tens of thousands of images in one single album, this could cause your server to crash, burn your house, kill your cat, etc. You have been warned. My biggest album has around 500 pictures, server uses ssd storage, no big deal.
+Be aware that each images data is extracted from the file directly when the page is loaded (category, thumbnails, picture page). If you have albums with tens of thousands of images in one single album, this could cause your server to crash, burn your house, kill your cat, etc. You have been warned.
