@@ -80,7 +80,7 @@ $.getJSON(pwg_api, function (json) {
     $.each( images, function ( i, image ) {
        var src = image.derivatives.large.url; /* replace large with xlarge, medium, square */
        var name = image.file;
-       var link = image.page_url;
+       var link = image.categories[0].page_url;
        if (i === 0) {
           $('#last10items .carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '" class="active"></li>');
           $('#last10items .carousel-inner').append('<div class="item active text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '" height="' + image.height + '"></img></a></div>');
