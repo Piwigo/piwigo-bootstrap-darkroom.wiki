@@ -1,4 +1,4 @@
-The themes enables metadata display by default. This is more due to personal preference rather than a technical requirement.
+The theme enables metadata display by default. This is more due to personal preference rather than a technical requirement.
 
 You can hide the metadata by default by going to **Administration -> Plugins -> Local Files Editor -> Personal Plugin**
 
