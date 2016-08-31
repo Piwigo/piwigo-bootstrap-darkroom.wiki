@@ -2,18 +2,18 @@ Attempt to document support status for various plug-ins.
 
 | Plugin | Works? | Issues/Notes |
 |--------|-----------|--------|
-|(Add `<head>` element)[http://piwigo.org/ext/extension_view.php?eid=582]|Yes||
-|AdditionalPages|Yes|requires [_template/menubar_additional_pages.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/menubar_additional_pages.tpl)|
-|Advanced Menu Manager|No|https://github.com/Philio/bootstrapdefault/issues/10|
-|Batch Downloader|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
-|Copyrights|Yes||
-|Download by Size|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
-|Extended Description|Yes||
-|gdThumb|Yes||
-|GThumb+|Yes||
-|OpenStreetMap|Yes|requires [css fix for the button's icon](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/theme.css#L107)|
-|Perso Footer|Yes||
-|rightClick|Yes||
-|RV Menu Tree|No|expects a different menu structure|
-|RV Thumb Scroller|Yes||
-|VideoJS|Yes|PhotoSwipe slideshow uses it's own video implementation|
+|[Add `<head>` element](http://piwigo.org/ext/extension_view.php?eid=582)|Yes||
+|[Additional Pages](http://piwigo.org/ext/extension_view.php?eid=153)|Yes|requires [_template/menubar_additional_pages.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/menubar_additional_pages.tpl)|
+|[Advanced Menu Manager](http://piwigo.org/ext/extension_view.php?eid=250)|No|https://github.com/Philio/bootstrapdefault/issues/10|
+|[Batch Downloader](http://piwigo.org/ext/extension_view.php?eid=616)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|[Copyrights](http://piwigo.org/ext/extension_view.php?eid=537)|Yes||
+|[Download by Size](http://piwigo.org/ext/extension_view.php?eid=703)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|[Extended Description](http://piwigo.org/ext/extension_view.php?eid=175)|Yes||
+|[gdThumb](http://piwigo.org/ext/extension_view.php?eid=771)|Yes||
+|[GThumb+](http://piwigo.org/ext/extension_view.php?eid=591)|Yes||
+|[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)|Yes|requires [css fix for the button's icon](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/theme.css#L107)|
+|[Perso Footer](http://piwigo.org/ext/extension_view.php?eid=554)|Yes||
+|[rightClick](http://piwigo.org/ext/extension_view.php?eid=401)|Yes||
+|[RV Menutree](http://piwigo.org/ext/extension_view.php?eid=238)|No|expects a different menu structure|
+|[RV Thumb Scroller](http://piwigo.org/ext/extension_view.php?eid=493)|Yes||
+|[VideoJS](http://piwigo.org/ext/extension_view.php?eid=610)|Yes|PhotoSwipe slideshow uses it's own video implementation|
