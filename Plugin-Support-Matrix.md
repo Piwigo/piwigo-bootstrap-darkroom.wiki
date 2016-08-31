@@ -6,6 +6,7 @@ Attempt to document support status for various plug-ins.
 |AdditionalPages|Yes|requires [_template/menubar_additional_pages.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/menubar_additional_pages.tpl)|
 |Advanced Menu Manager|No|https://github.com/Philio/bootstrapdefault/issues/10|
 |Batch Downloader|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|Copyrights|Yes||
 |Download by Size|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
 |Extended Description|Yes||
 |gdThumb|Yes||
