@@ -18,3 +18,4 @@ $(document).ready(function() {
   $template->block_footer_script(array('require' => 'jquery'), $script_content);
 }
 ```
+Don't forget to actually enable the Personal Plugin in Administration -> Plugins
