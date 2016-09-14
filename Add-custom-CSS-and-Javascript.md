@@ -9,12 +9,13 @@ add_event_handler('init', 'add_my_custom_js');
 function add_my_custom_js() {
   global $template;
 
-  //ECMAScript6 multiline template literals
-  $script_content = `
+  //heredoc multiline, take care
+  $script_content = <<<EOT
 $(document).ready(function() {
   console.log('document ready!')
 })
-`;
+
+EOT;
   $template->block_footer_script(array('require' => 'jquery'), $script_content);
 }
 ```
