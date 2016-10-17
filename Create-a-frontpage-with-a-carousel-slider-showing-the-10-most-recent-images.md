@@ -78,15 +78,16 @@ $.getJSON(pwg_api, function (json) {
 
     /* loop over the results, and append the ol's and div's to above html skeleton */
     $.each( images, function ( i, image ) {
-       var src = image.derivatives.large.url; /* replace large with xlarge, medium, square */
+       var src = image.derivatives.xlarge.url; /* replace large with preferred derivative size */
+       var dheight = image.derivatives.xlarge.height; /* replace large with preferred derivative size */
        var name = image.file;
        var link = image.categories[0].page_url;
        if (i === 0) {
           $('#last10items .carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '" class="active"></li>');
-          $('#last10items .carousel-inner').append('<div class="item active text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '" height="' + image.height + '"></img></a></div>');
+          $('#last10items .carousel-inner').append('<div class="item active text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '" height="' + dheight + '"></img></a></div>');
        } else {
           $('#last10items .carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '"></li>');
-          $('#last10items .carousel-inner').append('<div class="item text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '" height="' + image.height + '"></img></a></div>');
+          $('#last10items .carousel-inner').append('<div class="item text-center"><a href="' + link + '"><img class="img-responsive" src="' + src + '" height="' + dheight + '"></img></a></div>');
        }
     });
 
@@ -96,7 +97,7 @@ $.getJSON(pwg_api, function (json) {
     $('#last10items .item>a>img').each(function() {
          if (window.innerHeight < window.innerWidth) {
             if ($(this).attr('height') > $height) {
-                $(this).css('margin-top', '-' + (($(this).attr('height') - $height) / 4) + 'px');
+                $(this).css('margin-top', '-' + (($(this).attr('height') - $height) / 2) + 'px');
             }
          } else {
             $(this).css({'max-height': '100%', 'min-height':'100%'});
