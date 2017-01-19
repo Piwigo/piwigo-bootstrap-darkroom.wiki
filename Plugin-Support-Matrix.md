@@ -14,7 +14,9 @@ Attempt to document support status for various plug-ins.
 |[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)|Yes|requires [css fix for the button's icon](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/theme.css#L107)|
 |[Perso Footer](http://piwigo.org/ext/extension_view.php?eid=554)|Yes||
 |[Protected Albums](http://piwigo.org/ext/extension_view.php?eid=597)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|[PWG Stuffs](http://piwigo.org/ext/extension_view.php?eid=190)|Yes|The width and column position settings do not work|
 |[rightClick](http://piwigo.org/ext/extension_view.php?eid=401)|Yes||
 |[RV Menutree](http://piwigo.org/ext/extension_view.php?eid=238)|No|expects a different menu structure|
 |[RV Thumb Scroller](http://piwigo.org/ext/extension_view.php?eid=493)|Yes||
+|[User Collections](http://piwigo.org/ext/extension_view.php?eid=615)|Yes||
 |[VideoJS](http://piwigo.org/ext/extension_view.php?eid=610)|Yes|PhotoSwipe slideshow uses it's own video implementation|
