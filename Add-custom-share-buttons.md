@@ -2,8 +2,8 @@ You may want to add share buttons for other services than "the big 3".
 
 This is requested quite often, and can be achieved quite easily by creating a custom plugin that adds some jQuery code.
 
-1. Go to **Administration -> Plugins -> Local Files Editor -> Personal Plugin**
-2. Add this code:
+1.) Go to **Administration -> Plugins -> Local Files Editor -> Personal Plugin**
+2.) Add this code:
 ```
 <?php
 
@@ -28,4 +28,5 @@ EOT;
 The interesting part here is the ```<a href="mailto:me@xy.net" title="Mail"><i class="fa fa-envelope"></a>```.
 You can paste any HTML code here from any service. The ```<i class="fa fa-envelope">```defines the icon to be shown.
 See http://fontawesome.io/icons/ for a full list of all icons.
-3. Enable the Personal Plugin in **Administration->Plugins**
+
+3.) Enable the Personal Plugin in **Administration->Plugins**
