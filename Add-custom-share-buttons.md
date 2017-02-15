@@ -22,7 +22,9 @@ EOT;
   $template->block_footer_script(array('require' => 'jquery'), $script_content);
 }
 
-?>```
+?>
+```
+
 The interesting part here is the ```<a href="mailto:me@xy.net" title="Mail"><i class="fa fa-envelope"></a>')```. You can paste any HTML code here from any service. The ```<i class="fa fa-envelope">```defines the icon to be shown. See http://fontawesome.io/icons/ for a full list of all icons.
 
 3. Enable the Personal Plugin in **Administration->Plugins**
