@@ -3,6 +3,7 @@ You may want to add share buttons for other services than "the big 3".
 This is requested quite often, and can be achieved quite easily by creating a custom plugin that adds some jQuery code.
 
 1.) Go to **Administration -> Plugins -> Local Files Editor -> Personal Plugin**
+
 2.) Add this code:
 ```
 <?php
