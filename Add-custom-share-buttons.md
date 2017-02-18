@@ -16,7 +16,7 @@ function add_custom_share_buttons() {
   $script_content = <<<EOT
 
 $(document).ready(function() {
-  $('#theImageShareButtons>section').append('<a href="mailto:me@xy.net" title="Mail"><i class="fa fa-envelope"></a>');
+  $('#theImageShareButtons>section').append('<a href="mailto:me@xy.net?subject=' + window.location + '" title="Mail"><i class="fa fa-envelope"></a>');
 })
 
 EOT;
