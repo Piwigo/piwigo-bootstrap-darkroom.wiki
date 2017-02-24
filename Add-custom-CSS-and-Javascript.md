@@ -3,8 +3,8 @@ To add custom CSS, use **Administration -> Themes -> Bootstrap Darkroom -> Confi
 
 # Javascript
 To add custom javascript, write a personal plugin.
-Go to Administration -> Plugins -> LocalFiles Editor -> Personal Plugin
-Paste this code somewhere between the `<?php` ... `?>` tags:
+1. Go to Administration -> Plugins -> LocalFiles Editor -> Personal Plugin
+2. Paste this code somewhere between the `<?php` ... `?>` tags:
 Here's an example:
 ```
 add_event_handler('init', 'add_my_custom_js');
