@@ -24,4 +24,5 @@ EOT;
 }
 ```
 The javascript code needs to be between the `<<<EOT`...`EOT`.
+
 Don't forget to actually enable the Personal Plugin in Administration -> Plugins
