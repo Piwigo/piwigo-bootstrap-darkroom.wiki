@@ -1,8 +1,24 @@
 # CSS
-To add custom CSS, use **Administration -> Themes -> Bootstrap Darkroom -> Configuration -> Bootstrap Default settings tab -> Custom CSS**, rather than Local Files editor. This ensures the custom CSS is applied in correct order after all the Bootstrap stuff.
+## Using LocalFiles Editor plugin
+You can add custom CSS using LocalFiles Editor Plugin -> Custom CSS tab
+
+## Using Boostrapdefault's local CSS feature
+In **Administration -> Themes -> Bootstrap Darkroom -> Configuration -> Bootstrap Default settings tab -> Custom CSS** you can add CSS directly, or upload it to local/bootstrapdefault/custom.css.
 
 # Javascript
-To add custom javascript, write a personal plugin.
+## Using local_head.tpl file
+You can add custom javascript code by placing a file called 'local_head.tpl' in `themes/bootstrap_darkroom/`.
+
+This file is persistent, will not be overwritten by theme updates, and uses the standard template syntax, like so:
+```
+{footer_script require='jquery'}
+$(document).ready(function() {
+  console.log('Hello!');
+});
+{/footer_script}
+```
+## Using Personal Plugin
+Another way is to write a personal plugin.
 
 1. Go to Administration -> Plugins -> LocalFiles Editor -> Personal Plugin
 2. Paste this code somewhere between the `<?php` ... `?>` tags:
