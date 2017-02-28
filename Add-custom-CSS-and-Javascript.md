@@ -7,7 +7,7 @@ In **Administration -> Themes -> Bootstrap Darkroom -> Configuration -> Bootstra
 
 # Javascript
 ## Using local_head.tpl file
-You can add custom javascript code by placing a file called 'local_head.tpl' in `themes/bootstrap_darkroom/`.
+You can add custom javascript code by placing a file called __local_head.tpl__ in `themes/bootstrap_darkroom/`.
 
 This file is persistent, will not be overwritten by theme updates, and uses the standard template syntax, like so:
 ```
