@@ -17,6 +17,10 @@ $(document).ready(function() {
 });
 {/footer_script}
 ```
+This way you can also add local javascript files easily. This example assumes a .js file placed into ''local/mystuff/feature.js''
+```
+{combine_script id='mystuff-feature.js' path='local/mystuff/feature.js' require='jquery' load='footer'}
+```
 ## Using Personal Plugin
 Another way is to write a personal plugin.
 
