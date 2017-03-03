@@ -7,7 +7,9 @@ In **Administration -> Themes -> Bootstrap Darkroom -> Configuration -> Bootstra
 
 # Javascript
 **Important**: by default, theme loads all JS files in the footer, including jQuery and Bootstrap.js.
+
 If you want to add inline javascript that depends on one of those, for example using PersoFooter plugin for site-wide code, you can use `$conf['bootstrap_darkroom_core_js_in_header'] = true;` in local/config/config.php (e.g. using LocalFiles Editor).
+
 This is not required for pages generated with AdditionalPages plugin, for that one they get loaded in header by default. Also this is not required for pure Javascript.
 
 The recommended way to load custom scripts is to use one of the following methods
