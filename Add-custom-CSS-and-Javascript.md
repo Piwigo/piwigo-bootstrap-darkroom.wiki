@@ -6,6 +6,7 @@ You can add custom CSS using LocalFiles Editor Plugin -> Custom CSS tab
 In **Administration -> Themes -> Bootstrap Darkroom -> Configuration -> Bootstrap Default settings tab -> Custom CSS** you can add CSS directly, or upload it to local/bootstrapdefault/custom.css.
 
 # Javascript
+## Inline scripts, e.g. with PersoFooter, PWGstuffs etc.
 **Important**: by default, theme loads all JS files in the footer, including jQuery and Bootstrap.js.
 
 If you want to add inline javascript that depends on one of those, for example using PersoFooter plugin for site-wide code, you can use `$conf['bootstrap_darkroom_core_js_in_header'] = true;` in _local/config/config.php_ (e.g. using LocalFiles Editor).
