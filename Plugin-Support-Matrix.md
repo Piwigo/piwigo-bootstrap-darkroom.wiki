@@ -13,6 +13,7 @@ Attempt to document support status for various plug-ins.
 |[GThumb+](http://piwigo.org/ext/extension_view.php?eid=591)|Yes||
 |[Language Switch](http://piwigo.org/ext/extension_view.php?eid=123)|Yes|requires Language Switch version >= 2.8.6.1|
 |[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)|Yes|requires [css fix for the button's icon](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/theme.css#L107)|
+|[Perso Favicon](http://piwigo.org/ext/extension_view.php?eid=462)|Yes|Changes only the favicon, not the app icons|
 |[Perso Footer](http://piwigo.org/ext/extension_view.php?eid=554)|Yes||
 |[Protected Albums](http://piwigo.org/ext/extension_view.php?eid=597)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
 |[PWG Stuffs](http://piwigo.org/ext/extension_view.php?eid=190)|Yes|The width and column position settings do not work|
