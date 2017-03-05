@@ -7,6 +7,7 @@ Some documentation, tips & tricks:
  * [[Hide image metadata by default]]
  * [[Replace default mobile webapp logo icons]]
  * [[Remove the "Mail to Webadmin" link in the footer]]
+ * [[Pre generate custom size derivatives]]
 * [[Add custom CSS and Javascript]]
 * [[Create a frontpage with a carousel slider showing the 10 most recent images]]
 * [[Embed a Carousel into the Jumbotron banner]]
