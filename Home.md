@@ -5,6 +5,7 @@ Some documentation, tips & tricks:
 * Custom Plugin Examples
  * [[Add custom share buttons]]
  * [[Hide image metadata by default]]
+ * [[Replace default mobile webapp logo icons]]
 * [[Add custom CSS and Javascript]]
 * [[Create a frontpage with a carousel slider showing the 10 most recent images]]
 * [[Embed a Carousel into the Jumbotron banner]]
