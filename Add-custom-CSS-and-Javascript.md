@@ -36,7 +36,7 @@ Another way is to write a personal plugin.
 1. Go to Administration -> Plugins -> LocalFiles Editor -> Personal Plugin
 2. Paste this code somewhere between the `<?php` ... `?>` tags:
 
-```
+ ```
 add_event_handler('init', 'add_my_custom_js');
 function add_my_custom_js() {
   global $template;
@@ -52,6 +52,5 @@ EOT;
   $template->block_footer_script(array('require' => 'jquery'), $script_content);
 }
 ```
-The javascript code needs to be between the `<<<EOT`...`EOT`.
-
-Don't forget to actually enable the Personal Plugin in Administration -> Plugins
+ The javascript code needs to be between the `<<<EOT`...`EOT`.
+3. Enable the Personal Plugin in Administration -> Plugins -> Manage
