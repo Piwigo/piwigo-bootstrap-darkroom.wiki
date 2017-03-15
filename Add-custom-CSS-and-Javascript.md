@@ -53,6 +53,7 @@ $(document).ready(function() {
 EOT;
   $template->block_footer_script(array('require' => 'jquery'), $script_content);
 }
-```
+ ```
  The javascript code needs to be between the `<<<EOT`...`EOT`.
+
 3. Enable the Personal Plugin in Administration -> Plugins -> Manage
