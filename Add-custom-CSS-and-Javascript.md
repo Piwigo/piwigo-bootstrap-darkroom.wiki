@@ -13,7 +13,7 @@ If you want to add inline javascript that depends on one of those, for example u
 
 This is not required for pages generated with AdditionalPages plugin, for that one they get loaded in header by default. Also this is not required for pure Javascript.
 
-The recommended way to load custom scripts is to use one of the following methods
+The recommended way to add custom scripts is to use one of the following methods
 
 ## Using local_head.tpl file
 You can add custom javascript code by placing a file called __local_head.tpl__ in `themes/bootstrap_darkroom/`.
