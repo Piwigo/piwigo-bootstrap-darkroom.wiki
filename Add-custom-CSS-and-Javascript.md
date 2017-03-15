@@ -26,10 +26,12 @@ $(document).ready(function() {
 });
 {/footer_script}
 ```
-This way you can also add local javascript files easily. This example assumes a .js file placed into _local/mystuff/feature.js_
+This way you can also add local javascript files easily.
 ```
 {combine_script id='my.js' path='local/mystuff/feature.js' require='jquery' load='footer'}
 ```
+The path is relative to the Piwigo root folder.
+
 ## Using Personal Plugin
 Another way is to write a personal plugin.
 
