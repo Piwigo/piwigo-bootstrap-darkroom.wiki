@@ -43,7 +43,6 @@ add_event_handler('init', 'add_my_custom_js');
 function add_my_custom_js() {
   global $template;
 
-  //heredoc multiline, take care
   $script_content = <<<EOT
 
 $(document).ready(function() {
