@@ -17,7 +17,7 @@ Attempt to document support status for various plug-ins.
 |[Perso Favicon](http://piwigo.org/ext/extension_view.php?eid=462)|Yes|Changes only the favicon, not the app icons|
 |[Perso Footer](http://piwigo.org/ext/extension_view.php?eid=554)|Yes||
 |[Protected Albums](http://piwigo.org/ext/extension_view.php?eid=597)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
-|[PWG Stuffs](http://piwigo.org/ext/extension_view.php?eid=190)|Yes|The width and column position settings do not work|
+|[PWG Stuffs](http://piwigo.org/ext/extension_view.php?eid=190)|Yes|The width and column position settings have no effect|
 |[Social Connect](http://piwigo.org/ext/extension_view.php?eid=684)|Partially|only the navbar integration is covered|
 |[rightClick](http://piwigo.org/ext/extension_view.php?eid=401)|Yes||
 |[RV Menutree](http://piwigo.org/ext/extension_view.php?eid=238)|No|expects a different menu structure|
