@@ -9,6 +9,7 @@ Attempt to document support status for various plug-ins.
 |[Copyrights](http://piwigo.org/ext/extension_view.php?eid=537)|Yes||
 |[Download by Size](http://piwigo.org/ext/extension_view.php?eid=703)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
 |[Extended Description](http://piwigo.org/ext/extension_view.php?eid=175)|Yes||
+|[Facetag](http://piwigo.org/ext/extension_view.php?eid=845)|Yes||
 |[gdThumb](http://piwigo.org/ext/extension_view.php?eid=771)|Yes||
 |[GThumb+](http://piwigo.org/ext/extension_view.php?eid=591)|Yes||
 |[Language Switch](http://piwigo.org/ext/extension_view.php?eid=123)|Yes|requires Language Switch version >= 2.8.6.1|
