@@ -1,12 +1,12 @@
 Welcome to the piwigo-bootstrap-darkroom wiki!
 
-! General stuff
+# General stuff
 * [[Plugin Support Matrix]]
 * [[Video support]]
 * [[EXIF Metadata in PhotoSwipe]]
 * [[Make it work like Smartpocket]]
 
-! Customize it
+# Customize it
 * [[Add custom CSS and Javascript]]
 * Custom Plugin Examples
   * [[Add custom share buttons]]
