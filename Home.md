@@ -18,3 +18,4 @@ Welcome to the piwigo-bootstrap-darkroom wiki!
   * [[Create a frontpage with a carousel slider showing the 10 most recent images]]
 * Fun with the Jumbotron banner
   * [[Embed a Carousel into the Jumbotron banner]]
+* [[Hall of Customizer's fame]]
