@@ -19,15 +19,15 @@ $conf['file_ext'] = array_merge(
 * If you use the piwigo-videojs, the video player on the picture page is the videojs one. The PhotoSwipe player is the standard HTML 5 player. To get the standard HTML 5 player on the picture page, you need to disable videojs.
 * Portrait mode videos (e.g. from mobile phones) need to be recoded in actual portrait orientation, rotation tags won't work. Here is a basic script I use for that:
 
- ```
- #!/bin/bash
- INPUT=$1
- OUTPUT=$2
- if [$# -ne 2]; then
+  ```
+  #!/bin/bash
+  INPUT=$1
+  OUTPUT=$2
+  if [$# -ne 2]; then
         echo "Usage: `basename $0` <input> <output>"
         exit 1
- fi
+  fi
 
- ffmpeg -i $INPUT -map_metadata 0 -c:v libx264 -c:a aac $OUTPUT
- ```
+  ffmpeg -i $INPUT -map_metadata 0 -c:v libx264 -c:a aac $OUTPUT
+  ```
 
