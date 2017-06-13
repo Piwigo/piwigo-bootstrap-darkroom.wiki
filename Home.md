@@ -14,7 +14,7 @@ Welcome to the piwigo-bootstrap-darkroom wiki!
   * [[Replace default mobile webapp logo icons]]
   * [[Remove the "Mail to Webadmin" link in the footer]]
   * [[Pre generate custom size derivatives]]
-* Fun with Additional pages
+* Fun with Additional Pages plugin and the webservice API
   * [[Create a frontpage with a carousel slider showing the 10 most recent images]]
 * Fun with the Jumbotron banner
   * [[Embed a Carousel into the Jumbotron banner]]
