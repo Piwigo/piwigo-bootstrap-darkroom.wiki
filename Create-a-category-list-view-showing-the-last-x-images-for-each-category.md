@@ -12,7 +12,8 @@ Full code for the page below. This needs to go into the "Additional Pages" page.
 </style>
 
 <h2>Category list</h2>
-<p>This example shows the latest 5 images per category, using the webservice API. View the page's source code to see how it's done.</p>
+<p>This example shows the latest 5 images per category, using the webservice API.</p>
+<a href="https://github.com/tkuther/piwigo-bootstrap-darkroom/wiki/Create-a-category-list-view-showing-the-last-x-images-for-each-category" class="btn btn-primary">See how it's done</a>
 
 <div id="categories" class="container">
 </div>
