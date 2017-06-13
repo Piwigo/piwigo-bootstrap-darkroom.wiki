@@ -16,6 +16,7 @@ Welcome to the piwigo-bootstrap-darkroom wiki!
   * [[Pre generate custom size derivatives]]
 * Fun with Additional Pages plugin and the webservice API
   * [[Create a frontpage with a carousel slider showing the 10 most recent images]]
+  * [[Create a category list view showing the last x images for each category]]
 * Fun with the Jumbotron banner
   * [[Embed a Carousel into the Jumbotron banner]]
 * [[Hall of Customizer's fame]]
