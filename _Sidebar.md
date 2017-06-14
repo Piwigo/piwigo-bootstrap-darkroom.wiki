@@ -18,4 +18,4 @@
 ## Fun with the Jumbotron banner
   * [[Embed a Carousel into the Jumbotron banner]]
 ## More examples
-* [[Hall of Customizer's fame]]
+* [[Customizer's hall of fame]]
