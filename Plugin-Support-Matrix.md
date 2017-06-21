@@ -23,5 +23,5 @@ Attempt to document support status for various plug-ins.
 |[rightClick](http://piwigo.org/ext/extension_view.php?eid=401)|Yes||
 |[RV Menutree](http://piwigo.org/ext/extension_view.php?eid=238)|No|expects a different menu structure|
 |[RV Thumb Scroller](http://piwigo.org/ext/extension_view.php?eid=493)|Yes||
-|[User Collections](http://piwigo.org/ext/extension_view.php?eid=615)|Yes||
+|[User Collections](http://piwigo.org/ext/extension_view.php?eid=615)|Yes, mostly|The moushover on the thumbnail index page does not work with the default grid, it does work with GThumb+ plugin.|
 |[VideoJS](http://piwigo.org/ext/extension_view.php?eid=610)|Yes|PhotoSwipe slideshow uses it's own video implementation|
