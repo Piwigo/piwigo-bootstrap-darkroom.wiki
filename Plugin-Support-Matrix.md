@@ -5,7 +5,7 @@ Attempt to document support status for various plug-ins.
 |[Add `<head>` element](http://piwigo.org/ext/extension_view.php?eid=582)|Yes||
 |[Additional Pages](http://piwigo.org/ext/extension_view.php?eid=153)|Yes||
 |[Admin Tools](http://piwigo.org/ext/extension_view.php?eid=720)|Yes||
-|[Advanced Menu Manager](http://piwigo.org/ext/extension_view.php?eid=250)|No|https://github.com/Philio/bootstrapdefault/issues/10|
+|[Advanced Menu Manager](http://piwigo.org/ext/extension_view.php?eid=250)|No|FUlly incompatible, see also [bootstrapdefault/issues/10](https://github.com/Philio/bootstrapdefault/issues/10)|
 |[Batch Downloader](http://piwigo.org/ext/extension_view.php?eid=616)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[Copyrights](http://piwigo.org/ext/extension_view.php?eid=537)|Yes||
 |[Download by Size](http://piwigo.org/ext/extension_view.php?eid=703)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
