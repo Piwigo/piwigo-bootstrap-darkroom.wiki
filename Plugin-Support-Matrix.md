@@ -5,19 +5,19 @@ Attempt to document support status for various plug-ins.
 |[Add `<head>` element](http://piwigo.org/ext/extension_view.php?eid=582)|Yes||
 |[Additional Pages](http://piwigo.org/ext/extension_view.php?eid=153)|Yes|requires [_template/menubar_additional_pages.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/menubar_additional_pages.tpl)|
 |[Advanced Menu Manager](http://piwigo.org/ext/extension_view.php?eid=250)|No|https://github.com/Philio/bootstrapdefault/issues/10|
-|[Batch Downloader](http://piwigo.org/ext/extension_view.php?eid=616)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|[Batch Downloader](http://piwigo.org/ext/extension_view.php?eid=616)|Yes|requires [_template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[Copyrights](http://piwigo.org/ext/extension_view.php?eid=537)|Yes||
-|[Download by Size](http://piwigo.org/ext/extension_view.php?eid=703)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|[Download by Size](http://piwigo.org/ext/extension_view.php?eid=703)|Yes|requires [_template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[Extended Description](http://piwigo.org/ext/extension_view.php?eid=175)|Yes||
 |[Facetag](http://piwigo.org/ext/extension_view.php?eid=845)|Yes||
 |[gdThumb](http://piwigo.org/ext/extension_view.php?eid=771)|Yes||
 |[GThumb+](http://piwigo.org/ext/extension_view.php?eid=591)|Yes||
 |[Language Switch](http://piwigo.org/ext/extension_view.php?eid=123)|Yes|requires Language Switch version >= 2.8.6.1|
 |[Manage Properties Photos](http://piwigo.org/ext/extension_view.php?eid=783)|No|expects a different DOM structure for preg_replace, no template support|
-|[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)|Yes|requires [css fix for the button's icon](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/theme.css#L107)|
+|[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)|Yes|requires [_template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[Perso Favicon](http://piwigo.org/ext/extension_view.php?eid=462)|Yes|Changes only the favicon, not the app icons|
 |[Perso Footer](http://piwigo.org/ext/extension_view.php?eid=554)|Yes||
-|[Protected Albums](http://piwigo.org/ext/extension_view.php?eid=597)|Yes|requires [_js/plugin_fixes.js_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/js/plugin_fixes.js)|
+|[Protected Albums](http://piwigo.org/ext/extension_view.php?eid=597)|Yes|requires [_template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[PWG Stuffs](http://piwigo.org/ext/extension_view.php?eid=190)|Yes||
 |[Social Connect](http://piwigo.org/ext/extension_view.php?eid=684)|Partially|only the navbar integration is covered|
 |[rightClick](http://piwigo.org/ext/extension_view.php?eid=401)|Yes||
