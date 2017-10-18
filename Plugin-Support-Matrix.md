@@ -19,6 +19,7 @@ Attempt to document support status for various plug-ins.
 |[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[Perso Favicon](http://piwigo.org/ext/extension_view.php?eid=462)|Yes|Changes only the favicon, not the app icons|
 |[Perso Footer](http://piwigo.org/ext/extension_view.php?eid=554)|Yes||
+|[Piwecard](http://piwigo.org/ext/extension_view.php?eid=487)|Yes|The form uses its default styling, pretty much not looking like Bootstrap|
 |[Protected Albums](http://piwigo.org/ext/extension_view.php?eid=597)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[PWG Stuffs](http://piwigo.org/ext/extension_view.php?eid=190)|Yes||
 |[Social Connect](http://piwigo.org/ext/extension_view.php?eid=684)|Partially|only the navbar integration is covered|
