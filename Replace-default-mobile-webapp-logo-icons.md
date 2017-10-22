@@ -1,4 +1,4 @@
-You can replace the default mobile webapp logo icons (_themes/bootstrapdefault/img/logo.png_) by using a custom plugin.
+You can replace the default mobile webapp logo icons (_themes/bootstrap_darkroom/img/logo.png_) by using a custom plugin.
 
 1. Upload you image somewhere in the Piwigo folder, the _local/_ subfolder is a good spot
 2. In **Administration -> Plugins -> LocalFiles Editor -> Personal Plugin** add following between the `<?php .. ?>` tags:
