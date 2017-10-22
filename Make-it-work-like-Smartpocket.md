@@ -6,5 +6,5 @@ This means:
 To get this behaviour:
 * Install and enable GThumb+ or gdThumb plugin
 * Install and enable RV Thumbnail Scroller plugin
-* Go to Administration -> Themes -> Bootstrap Darkroom configuration -> Darkroom Extra settings tab
+* Go to Administration -> Themes -> Bootstrap Darkroom configuration -> Appearance tab
  * Set **Thumbnail link target** to either **PhotoSwipe** (for both desktop and mobile), or **PhotoSwipe (mobile devices only)**
