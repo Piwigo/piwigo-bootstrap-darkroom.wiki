@@ -10,7 +10,7 @@ function changeAppIconFilter() {
 }
 
 function changeAppIcon($content, &$smarty) {
-  $search = '#themes/bootstrapdefault/img/logo.png#';
+  $search = '#themes/bootstrap_darkroom/img/logo.png#';
 
   $replacement = 'local/mylogo.png';  /* <-- Set your logo path/name here */
 
