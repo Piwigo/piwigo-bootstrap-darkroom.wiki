@@ -3,7 +3,7 @@
 You can add custom CSS using LocalFiles Editor Plugin -> Custom CSS tab
 
 ## Using the theme's built-in local CSS feature
-In **Administration -> Themes -> Bootstrap Darkroom -> Configuration -> Bootstrap Default settings tab -> Custom CSS** you can add CSS directly, or upload it to local/bootstrapdefault/custom.css.
+In **Administration -> Themes -> Bootstrap Darkroom -> Configuration -> Appearance tab -> Custom CSS** you can add CSS directly, or upload it to local/bootstrapdefault/custom.css.
 
 ## Using a rules.css file
 You can add your custom CSS to local/css/rules.css (affects all themes), or local/css/bootstrap_darkroom-rules.css (affects only Bootstrap Darkroom).
