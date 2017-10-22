@@ -1,4 +1,5 @@
 # General stuff
+* [[Frequently Asked Questions]]
 * [[Plugin Support Matrix]]
 * [[Video support]]
 * [[EXIF Metadata in PhotoSwipe]]
