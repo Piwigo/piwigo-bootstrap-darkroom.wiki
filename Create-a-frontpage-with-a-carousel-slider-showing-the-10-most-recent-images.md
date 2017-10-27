@@ -65,6 +65,7 @@ function setHeights() {
 
 /* we call the Piwigo API on our server to give us the 10 most recent images from all categories */
 var pwg_api = "/ws.php?format=json&method=pwg.categories.getImages&recursive=true&per_page=10&recursive=true&order=date_available%20desc";
+/* parse the result */
 $.getJSON(pwg_api, function (json) {
     var images = json.result.images;
 
