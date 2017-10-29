@@ -57,7 +57,11 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
 <!-- Now, the jQuery voodoo -->
 <script type="text/javascript">
 function setHeights() {
-    var height = window.innerHeight - ($('.jumbotron').outerHeight() + $('.navbar-main').height());
+    if ($('.jumbotron').length > 0) {
+      var height = window.innerHeight - ($('.jumbotron').outerHeight() + $('.navbar-main').height());
+    } else {
+      var height = window.innerHeight - $('.navbar-main').height();
+    }
     var bottom = window.innerHeight - height + 40;
     $('#last10items .carousel-inner').css('height', height);
     $('#last10items').find('.carousel-caption').css('bottom', bottom + 'px');
