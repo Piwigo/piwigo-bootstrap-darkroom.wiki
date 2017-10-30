@@ -29,7 +29,10 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
   background-size: cover;
 }
 .carousel-caption a {
-  color: #fff;
+  color: #eee;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 4px;
 }
 </style>
 
@@ -58,11 +61,11 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
 <script type="text/javascript">
 function setHeights() {
     if ($('.jumbotron').length > 0) {
-      var height = window.innerHeight - ($('.jumbotron').outerHeight() + $('.navbar-main').height());
+      var height = window.innerHeight - $('.navbar-main').outerHeight() - $('.jumbotron').outerHeight();
     } else {
-      var height = window.innerHeight - $('.navbar-main').height();
+      var height = window.innerHeight - $('.navbar-main').outerHeight();
     }
-    var bottom = window.innerHeight - height + 40;
+    var bottom = window.innerHeight - height + (height * 0.1);
     $('#last10items .carousel-inner').css('height', height);
     $('#last10items').find('.carousel-caption').css('bottom', bottom + 'px');
 }
@@ -81,17 +84,18 @@ $.getJSON(pwg_api, function (json) {
        var link = image.categories[0].page_url;
        if (i === 0) {
           $('#last10items .carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '" class="active"></li>');
-          $('#last10items .carousel-inner').append('<div class="carousel-item active text-center" style="background-image: url(\'' + src + '\')"><div class="carousel-caption"><h3><a href="' + link + '">' + name + '</a></h3></div></div>');
+          $('#last10items .carousel-inner').append('<div class="carousel-item active text-center" style="background-image: url(\'' + src + '\')"><div class="carousel-caption"><a href="/index/categories">Enter the gallery</a></div></div>');
        } else {
           $('#last10items .carousel-indicators').append('<li data-target="#last10items" data-slide-to="' + i + '"></li>');
-          $('#last10items .carousel-inner').append('<div class="carousel-item text-center" style="background-image: url(\'' + src + '\')"><div class="carousel-caption"><h3><a href="' + link + '">' + name + '</a></h3></div></div>');
+          $('#last10items .carousel-inner').append('<div class="carousel-item text-center" style="background-image: url(\'' + src + '\')"><div class="carousel-caption"><a href="/index/categories">Enter the gallery</a></div></div>');
        }
     });
 
-    $('#theHeader').html('<h1>Make it your own</h1><p>With a little bit of jQuery and CSS. <a class="btn btn-info" href="https://github.com/tkuther/piwigo-bootstrap-darkroom/wiki/Create-a-frontpage-with-a-carousel-slider-showing-the-10-most-recent-images" role="button">See how it\'s done</a></p>');
-
     $('#last10items').closest('.container').addClass('w-100 mx-0').removeClass('container');
     setHeights();
+
+    /* Change content of the jumbotron */
+    $('#theHeader').html('<h1>Make it your own</h1><p>With a little bit of jQuery and CSS. <a class="btn btn-info" href="https://github.com/tkuther/piwigo-bootstrap-darkroom/wiki/Create-a-frontpage-with-a-carousel-slider-showing-the-10-most-recent-images" role="button">See how it\'s done</a></p>');
 });
 
 $(window).on('resize', function() {
