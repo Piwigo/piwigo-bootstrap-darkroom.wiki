@@ -5,7 +5,7 @@ There are two CSS classes for the font color (dark/light) and bg-* classes for t
 In Bootstrap Darkroom all styles have predefined classes for the navbar styling.
 Since version 2.1.1 those can be overridden using local configuration via **LocalFiles Editor -> Local config**
 
-### Example: Bootswatch Lumen
+### Example: Bootswatch Lumen with white Navbar
 - see the 3 available navbar themes on https://bootswatch.com/lumen/
 - the default in Darkroom uses the blue navbar which is "navbar-dark bg-primary"
 
