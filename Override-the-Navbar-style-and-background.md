@@ -16,7 +16,7 @@ $conf['bootstrap_darkroom_navbar_main_bg'] = 'bg-light';
 $conf['bootstrap_darkroom_navbar_contextual_style'] = 'navbar-light';
 $conf['bootstrap_darkroom_navbar_contextual_bg'] = 'bg-light';
 ```
-The same works for all other Bootswatch themes, check the page for each theme to see the 3 different navbar 
+The same works for all other Bootswatch themes.
 
 ### Example: Custom colors
 Create custom CSS
