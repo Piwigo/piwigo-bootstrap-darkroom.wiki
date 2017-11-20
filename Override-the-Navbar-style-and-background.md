@@ -1,6 +1,6 @@
 Bootstrap 4 introduced theming CSS classes for the navbars.
 
-There are two CSS classes for the font color (dark/light) and bg-* classes for the background.
+There are two CSS classes for the font color (navbar-dark, navbar-light) and bg-* classes for the background.
 
 In Bootstrap Darkroom all styles have predefined classes for the navbar styling.
 Since version 2.1.1 those can be overridden using local configuration via **LocalFiles Editor -> Local config**
