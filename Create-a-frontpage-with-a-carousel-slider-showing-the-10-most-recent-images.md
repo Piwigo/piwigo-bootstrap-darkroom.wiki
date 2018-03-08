@@ -62,7 +62,7 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
 
 <!-- Now, the jQuery voodoo -->
 <script type="text/javascript">
-/* change following to match your Piwigo's root context, e.g. / or /gallery or similar */
+/* change following to match your Piwigo's root context, e.g. "/", "/gallery/", "/pictures/" or similar, but DO NOT FORGET THE TRAILING SLASH */
 var pwg_root = '/';
 
 /* the api URL, no need to change this */
