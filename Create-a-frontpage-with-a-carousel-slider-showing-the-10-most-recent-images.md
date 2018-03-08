@@ -34,6 +34,9 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
   background-color: rgba(0, 0, 0, 0.4);
   border-radius: 4px;
 }
+.carousel-indicators {
+  bottom: 2rem;
+}
 </style>
 
 <!-- HTML code -->
@@ -59,6 +62,12 @@ The fading transition requires Bootstrap Darkroom >= 1.4.1 (CSS code included si
 
 <!-- Now, the jQuery voodoo -->
 <script type="text/javascript">
+/* change following to match your Piwigo's root context, e.g. / or /gallery or similar */
+var pwg_root = '/';
+
+/* the api URL, no need to change this */
+var pwg_api = pwg_root + 'ws.php?format=json&method=pwg.categories.getImages&recursive=true&per_page=10&recursive=true&order=date_available%20desc';
+
 function setHeights() {
     if ($('.jumbotron').length > 0) {
       var height = window.innerHeight - $('.navbar-main').outerHeight() - $('.jumbotron').outerHeight();
@@ -70,8 +79,6 @@ function setHeights() {
     $('#last10items').find('.carousel-caption').css('bottom', bottom + 'px');
 }
 
-/* we call the Piwigo API on our server to give us the 10 most recent images from all categories */
-var pwg_api = "/ws.php?format=json&method=pwg.categories.getImages&recursive=true&per_page=10&recursive=true&order=date_available%20desc";
 /* parse the result */
 $.getJSON(pwg_api, function (json) {
     var images = json.result.images;
@@ -91,16 +98,14 @@ $.getJSON(pwg_api, function (json) {
        }
     });
 
-    $('#last10items').closest('.container').addClass('w-100 mx-0').removeClass('container');
+    $('#last10items').closest('.container').addClass('w-100 h-100 mx-0').removeClass('container');
     setHeights();
-
-    /* Change content of the jumbotron */
-    $('#theHeader').html('<h1>Make it your own</h1><p>With a little bit of jQuery and CSS. <a class="btn btn-info" href="https://github.com/tkuther/piwigo-bootstrap-darkroom/wiki/Create-a-frontpage-with-a-carousel-slider-showing-the-10-most-recent-images" role="button">See how it\'s done</a></p>');
 });
 
 $(window).on('resize', function() {
   setHeights();
 });
+
 </script>
 ```
 Note: updated for Bootstrap v4.
