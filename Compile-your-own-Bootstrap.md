@@ -7,4 +7,4 @@ You need to know how to develop your own Bootstrap theme using Sass, variable ov
 3. Compile the stylesheet using `npm run build:custom`
 4. Select the "Custom" style in Bootstrap Darkroom's configuration
 
-The _scss/custom/*.scss_ and generated _css/custom/*.css_ files are excluded in .gitignore and therefore will be persitent across theme updates.
+The _scss/custom/*.scss_ and generated _css/custom/*.css_ files are excluded in .gitignore and therefore will be persistent across theme updates.
