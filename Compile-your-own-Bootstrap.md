@@ -1,4 +1,4 @@
-This is especially useful for those who'd like to fully customize colors and other things from default Bootstrap, bootstrap-material-design or Bootswatch, and is considered to to be the most advanced method of customizing the theme.
+This is especially useful for those who'd like to fully customize colors and other things from default Bootstrap, bootstrap-material-design or Bootswatch, and is considered to be the most advanced method of customizing the theme.
 
 You need to know how to develop your own Bootstrap theme using Sass, variable overrides and all that. Explaining this goes way beyond the scope of this wiki. So this is for those that already know what I'm talking about.
 
