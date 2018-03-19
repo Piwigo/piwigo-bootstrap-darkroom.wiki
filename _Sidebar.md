@@ -8,6 +8,7 @@
 # Customize it
 * [[Add custom CSS and Javascript]]
 * [[Override the Navbar style and background]]
+* [[Compile your own Bootstrap]]
 ## Custom Plugin Examples
   * [[Add custom share buttons]]
   * [[Hide image metadata by default]]
