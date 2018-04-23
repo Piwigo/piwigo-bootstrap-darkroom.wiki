@@ -13,7 +13,7 @@ Attempt to document support status for various plug-ins.
 |[Embedded Videos](http://piwigo.org/ext/extension_view.php?eid=136)|Yes, partially|In PhotoSwipe, only the thumbnail is displayed, no video|
 |[EXIF View](http://piwigo.org/ext/extension_view.php?eid=155)|Yes||
 |[Extended Description](http://piwigo.org/ext/extension_view.php?eid=175)|Yes||
-|[Facetag](http://piwigo.org/ext/extension_view.php?eid=845)|Yes||
+|[Facetag](http://piwigo.org/ext/extension_view.php?eid=845)|Partially|Menu button doesn't work|
 |[gdThumb](http://piwigo.org/ext/extension_view.php?eid=771)|Yes||
 |[GThumb+](http://piwigo.org/ext/extension_view.php?eid=591)|Yes||
 |[Language Switch](http://piwigo.org/ext/extension_view.php?eid=123)|Yes|requires Language Switch version >= 2.8.6.1|
