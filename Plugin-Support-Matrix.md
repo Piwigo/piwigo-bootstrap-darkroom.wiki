@@ -17,6 +17,7 @@ Attempt to document support status for various plug-ins.
 |[GThumb+](http://piwigo.org/ext/extension_view.php?eid=591)|Yes||
 |[Language Switch](http://piwigo.org/ext/extension_view.php?eid=123)|Yes|requires Language Switch version >= 2.8.6.1|
 |[Manage Properties Photos](http://piwigo.org/ext/extension_view.php?eid=783)|No|expects a different DOM structure for preg_replace, no template support|
+|[Mugshot](http://piwigo.org/ext/extension_view.php?eid=867&rid=6496)|Yes||
 |[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[Perso Favicon](http://piwigo.org/ext/extension_view.php?eid=462)|Yes|Changes only the favicon, not the app icons|
 |[Perso Footer](http://piwigo.org/ext/extension_view.php?eid=554)|Yes||
