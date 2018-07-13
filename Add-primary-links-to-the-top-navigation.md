@@ -1,5 +1,5 @@
 ###  1. Configure links
-The list of (extenal) links can be configured in **local/config/config.inc.php** (e.g. with LocalFiles Editor -> Custom configuration)
+The list of (extenal) links can be configured in _local/config/config.inc.php_ (e.g. with LocalFiles Editor -> Custom configuration)
 
 See https://github.com/Piwigo/Piwigo/blob/master/include/config_default.inc.php#L133 for documentation.
 
@@ -16,7 +16,7 @@ mkdir template-extensions/bootstrap_darkroom
 cp themes/bootstrap_darkroom/template/menubar_links.tpl template-extensions/bootstrap_darkroom/
 ```
 
-Now edit template-extensions/bootstrap_darkroom/menubar_links.tpl to look as follows:
+Now edit _template-extensions/bootstrap_darkroom/menubar_links.tpl_ to look as follows:
 ```
 {foreach from=$block->data item=link}
   <li class="nav-item">
