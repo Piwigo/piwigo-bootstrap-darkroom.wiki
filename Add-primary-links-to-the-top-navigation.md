@@ -1,4 +1,4 @@
-###  Configure links
+###  1. Configure links
 The list of (extenal) links can be configured in **local/config/config.inc.php** (e.g. with LocalFiles Editor -> Custom configuration)
 
 See https://github.com/Piwigo/Piwigo/blob/master/include/config_default.inc.php#L133 for documentation.
@@ -10,7 +10,7 @@ $conf['links'] = array(
   'https://facebook.com' => 'Facebook',
   );
 ```
-### Create a template overide for menubar_links.tpl
+### 2. Create a template overide for menubar_links.tpl
 ```
 mkdir template-extensions/bootstrap_darkroom
 cp themes/bootstrap_darkroom/template/menubar_links.tpl template-extensions/bootstrap_darkroom/
@@ -24,7 +24,7 @@ Now edit template-extensions/bootstrap_darkroom/menubar_links.tpl to look as fol
   </li>
 {/foreach}
 ```
-### Activate the template override
+### 3. Activate the template override
 Go to Administration -> Configuration -> Templates and select:
 - adjusted template: bootstrap_darkroom/menubar_links.tpl
 - original: menubar_links.tpl
