@@ -29,3 +29,9 @@ Go to Administration -> Configuration -> Templates and select:
 - adjusted template: bootstrap_darkroom/menubar_links.tpl
 - original: menubar_links.tpl
 - connected theme: bootstrap_darkroom
+
+### Structures
+It's possible to create structures by insterting the html code in _template-extensions/bootstrap_darkroom/menubar_links.tpl_. 
+- Configure at least one link in ```$conf['links']``` as shown above, so the menu gets activated
+- Remove the `{foreach}..{/foreach} loop code
+- Add your own (hardcoded) structure using bootstrap 4.x nav syntax
