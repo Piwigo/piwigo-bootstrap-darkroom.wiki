@@ -46,3 +46,4 @@ function bm_gen_custom_derivatives_action($action, $collection) {
   }
 }
 ```
+Note: this one requires php curl support.
