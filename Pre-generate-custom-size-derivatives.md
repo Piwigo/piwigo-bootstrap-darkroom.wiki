@@ -1,5 +1,8 @@
 If your server is low on precessing power, you can pre-generate derivatives. Unfortunately the default batch manager action for this does not work for custom size derivates which are used by Bootstrap Default/Darkroom's default thumbnail grid and also plugins like gdThumb and GThumb+.
-You can use following plugin. It will add a new batch manager action called "Pre-generate custom size derivatives"
+
+You can use following plugin. It will add a new batch manager action called "Pre-generate custom size derivatives".
+
+In Admin -> Plugins -> LocalFiles Editor -> Personal Plugin Tab, add following somewhere between the `<?php ... ?>`:
 ```
 add_event_handler('loc_end_element_set_global', 'bm_gen_custom_derivatives_form');
 add_event_handler('element_set_global_action', 'bm_gen_custom_derivatives_action', EVENT_HANDLER_PRIORITY_NEUTRAL, 2);
