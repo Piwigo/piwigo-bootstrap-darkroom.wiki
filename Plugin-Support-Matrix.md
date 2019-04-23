@@ -30,5 +30,5 @@ Attempt to document support status for various plug-ins.
 |[RV Maps & Earth](http://piwigo.org/ext/extension_view.php?eid=122)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[RV Menutree](http://piwigo.org/ext/extension_view.php?eid=238)|**No**|expects a different menu structure|
 |[RV Thumb Scroller](http://piwigo.org/ext/extension_view.php?eid=493)|Yes||
-|[User Collections](http://piwigo.org/ext/extension_view.php?eid=615)|Yes||
+|[User Collections](http://piwigo.org/ext/extension_view.php?eid=615)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[VideoJS](http://piwigo.org/ext/extension_view.php?eid=610)|Yes|PhotoSwipe slideshow uses it's own video implementation|
