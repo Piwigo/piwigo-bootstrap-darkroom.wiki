@@ -10,7 +10,7 @@ Attempt to document support status for various plug-ins.
 |[Contact1menu](http://piwigo.org/ext/extension_view.php?eid=479)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
 |[Copyrights](http://piwigo.org/ext/extension_view.php?eid=537)|Yes||
 |[Download by Size](http://piwigo.org/ext/extension_view.php?eid=703)|Yes|requires [template/_plugin_fixes_js.tpl_](https://github.com/tkuther/piwigo-bootstrap-darkroom/blob/master/template/_plugin_fixes_js.tpl)|
-|[Embedded Videos](http://piwigo.org/ext/extension_view.php?eid=136)|Yes, partially|In PhotoSwipe, only the thumbnail is displayed, no video|
+|[Embedded Videos](http://piwigo.org/ext/extension_view.php?eid=136)|No||
 |[EXIF View](http://piwigo.org/ext/extension_view.php?eid=155)|Yes||
 |[Extended Description](http://piwigo.org/ext/extension_view.php?eid=175)|Yes||
 |[Facetag](http://piwigo.org/ext/extension_view.php?eid=845)|Partially|Menu button doesn't work|
