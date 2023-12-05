@@ -6,7 +6,7 @@ It uses PHPs read_exif_data function through Piwigo's get_exif_data(), which req
 Implementing a proper exif extraction using exiftool or similar is beyond the scope of a theme, but at least you have an option to override the default mapping in _local/config/config.inc.php_.
 
 ```
-$config['bootstrap_darkroom_ps_exif_mapping' = array(
+$config['bootstrap_darkroom_ps_exif_mapping'] = array(
         'date_creation' => 'DateTimeOriginal',
         'make'          => 'Make',
         'model'         => 'Model',
